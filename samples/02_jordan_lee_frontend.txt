@@ -1,0 +1,22 @@
+Jordan Lee
+Frontend Engineer
+jordan.lee.demo@example.com | +1-555-0102 | Austin, TX
+
+SUMMARY
+Frontend engineer focused on React and TypeScript product UI with strong accessibility habits.
+
+SKILLS
+React, TypeScript, CSS, HTML, Accessibility (a11y), Jest, Webpack
+
+EXPERIENCE
+Frontend Engineer — Brightboard (2020–Present)
+- Shipped React + TypeScript design system components
+- Improved Lighthouse accessibility scores across core flows
+- Partnered with design on responsive CSS layouts
+
+UI Developer — Pixel Harbor (2018–2020)
+- Implemented marketing and dashboard UIs in React
+- Wrote component tests with Jest
+
+EDUCATION
+B.A. Interactive Media — University of Texas

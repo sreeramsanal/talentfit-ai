@@ -1,0 +1,246 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --rm-ink: #0f1c24;
+  --rm-muted: #5a6b76;
+  --rm-accent: #0f766e;
+  --rm-accent-soft: #ccfbf1;
+  --rm-surface: rgba(255, 255, 255, 0.86);
+  --rm-border: #d5dee5;
+  --rm-danger-soft: #ffe4e6;
+  --rm-danger: #9f1239;
+}
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+  font-family: "Manrope", system-ui, sans-serif !important;
+  color: var(--rm-ink);
+}
+
+[data-testid="stAppViewContainer"] {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #d8f3ef 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #e8eef3 0%, transparent 50%),
+    linear-gradient(180deg, #f4f7f9 0%, #eef2f5 100%) !important;
+}
+
+[data-testid="stHeader"] {
+  background: transparent !important;
+}
+
+.block-container {
+  padding-top: 1.5rem !important;
+  max-width: 1120px !important;
+}
+
+/* Brand hero */
+.rm-hero {
+  margin: 0 0 1.75rem 0;
+  padding: 1.35rem 1.5rem 1.5rem;
+  border-radius: 18px;
+  background: var(--rm-surface);
+  border: 1px solid var(--rm-border);
+  box-shadow: 0 10px 30px rgba(15, 28, 36, 0.06);
+  animation: rm-fade 0.45s ease-out;
+}
+
+.rm-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 2.35rem;
+  letter-spacing: -0.02em;
+  color: var(--rm-ink);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.rm-tagline {
+  margin: 0.45rem 0 0;
+  color: var(--rm-muted);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.rm-section-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rm-accent);
+  margin: 0 0 0.5rem;
+}
+
+/* Column panels (Streamlit columns — do not wrap widgets in raw HTML divs) */
+div[data-testid="stHorizontalBlock"] > div[data-testid="column"] {
+  background: var(--rm-surface);
+  border: 1px solid var(--rm-border);
+  border-radius: 16px;
+  padding: 1rem 1.1rem 0.85rem;
+  box-shadow: 0 6px 20px rgba(15, 28, 36, 0.04);
+}
+
+/* Results */
+.rm-results-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.25rem 0 0.85rem;
+}
+
+.rm-results-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.45rem;
+  margin: 0;
+}
+
+.rm-results-meta {
+  color: var(--rm-muted);
+  font-size: 0.92rem;
+}
+
+.rm-card {
+  background: #fff;
+  border: 1px solid var(--rm-border);
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem 1.15rem;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 8px 22px rgba(15, 28, 36, 0.05);
+  animation: rm-rise 0.4s ease-out both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rm-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 28, 36, 0.08);
+}
+
+.rm-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.rm-name {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 650;
+  margin: 0;
+  color: var(--rm-ink);
+}
+
+.rm-meta {
+  color: var(--rm-muted);
+  font-size: 0.88rem;
+  margin-top: 0.2rem;
+}
+
+.rm-badge {
+  flex-shrink: 0;
+  background: var(--rm-accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  min-width: 3.6rem;
+  text-align: center;
+}
+
+.rm-badge.mid {
+  background: #0e7490;
+}
+
+.rm-badge.low {
+  background: #64748b;
+}
+
+.rm-summary {
+  color: var(--rm-ink);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  margin: 0.35rem 0 0.75rem;
+}
+
+.rm-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+}
+
+.rm-chip {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.rm-chip.ok {
+  background: var(--rm-accent-soft);
+  color: #115e59;
+}
+
+.rm-chip.miss {
+  background: var(--rm-danger-soft);
+  color: var(--rm-danger);
+}
+
+.rm-chip.neutral {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.rm-chip-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--rm-muted);
+  margin: 0.55rem 0 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Streamlit widgets polish */
+div[data-testid="stFileUploader"] section {
+  border-radius: 12px !important;
+  border: 1px dashed #94a3b8 !important;
+  background: #f8fafc !important;
+}
+
+.stButton > button {
+  border-radius: 10px !important;
+  font-weight: 650 !important;
+  background: var(--rm-accent) !important;
+  color: #fff !important;
+  border: none !important;
+  transition: filter 0.15s ease, transform 0.15s ease !important;
+}
+
+.stButton > button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+@keyframes rm-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rm-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

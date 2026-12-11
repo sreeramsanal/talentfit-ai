@@ -1,0 +1,40 @@
+%PDF-1.4
+1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj
+2 0 obj<< /Type /Pages /Kids [3 0 R] /Count 1 >>endobj
+3 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>endobj
+4 0 obj<< /Length 1303 >>stream
+BT /F1 10 Tf 50 750 Td (Samir Patel) Tj ET
+BT /F1 10 Tf 50 736 Td (Full-Stack Engineer) Tj ET
+BT /F1 10 Tf 50 722 Td (samir.patel.demo@example.com | +1-555-0103 | Chicago, IL) Tj ET
+BT /F1 10 Tf 50 708 Td () Tj ET
+BT /F1 10 Tf 50 694 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 50 680 Td (Full-stack engineer comfortable across Python APIs and React frontends, with AWS deployments.) Tj ET
+BT /F1 10 Tf 50 666 Td () Tj ET
+BT /F1 10 Tf 50 652 Td (SKILLS) Tj ET
+BT /F1 10 Tf 50 638 Td (Python, React, TypeScript, AWS, Docker, PostgreSQL, FastAPI \(basic\), Node.js) Tj ET
+BT /F1 10 Tf 50 624 Td () Tj ET
+BT /F1 10 Tf 50 610 Td (EXPERIENCE) Tj ET
+BT /F1 10 Tf 50 596 Td (Full-Stack Engineer ? Lakeview Software \(2019?Present\)) Tj ET
+BT /F1 10 Tf 50 582 Td (- Built customer portal in React + TypeScript) Tj ET
+BT /F1 10 Tf 50 568 Td (- Implemented Python services and AWS deployments \(ECS, S3\)) Tj ET
+BT /F1 10 Tf 50 554 Td (- Dockerized apps for consistent environments) Tj ET
+BT /F1 10 Tf 50 540 Td () Tj ET
+BT /F1 10 Tf 50 526 Td (Software Engineer ? Midwest Digital \(2017?2019\)) Tj ET
+BT /F1 10 Tf 50 512 Td (- Full-stack features across web apps) Tj ET
+BT /F1 10 Tf 50 498 Td () Tj ET
+BT /F1 10 Tf 50 484 Td (EDUCATION) Tj ET
+BT /F1 10 Tf 50 470 Td (B.S. Software Engineering ? University of Illinois) Tj ET
+endstream endobj
+5 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000235 00000 n 
+0000001588 00000 n 
+trailer<< /Size 6 /Root 1 0 R >>
+startxref
+1656
+%%EOF

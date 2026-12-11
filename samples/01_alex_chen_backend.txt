@@ -1,0 +1,22 @@
+Alex Chen
+Backend Engineer
+alex.chen.demo@example.com | +1-555-0101 | Seattle, WA
+
+SUMMARY
+Backend engineer with 5 years building APIs and data services in Python.
+
+SKILLS
+Python, FastAPI, PostgreSQL, Docker, Redis, REST APIs, CI/CD
+
+EXPERIENCE
+Senior Backend Engineer — Northwind Labs (2021–Present)
+- Designed FastAPI services handling 2M requests/day
+- Introduced Docker-based local and staging environments
+- Tuned PostgreSQL queries and Redis caching for latency
+
+Backend Engineer — Cascade Apps (2019–2021)
+- Built REST APIs in Python
+- Owned database migrations and monitoring
+
+EDUCATION
+B.S. Computer Science — University of Washington

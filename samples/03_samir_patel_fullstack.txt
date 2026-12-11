@@ -1,0 +1,21 @@
+Samir Patel
+Full-Stack Engineer
+samir.patel.demo@example.com | +1-555-0103 | Chicago, IL
+
+SUMMARY
+Full-stack engineer comfortable across Python APIs and React frontends, with AWS deployments.
+
+SKILLS
+Python, React, TypeScript, AWS, Docker, PostgreSQL, FastAPI (basic), Node.js
+
+EXPERIENCE
+Full-Stack Engineer — Lakeview Software (2019–Present)
+- Built customer portal in React + TypeScript
+- Implemented Python services and AWS deployments (ECS, S3)
+- Dockerized apps for consistent environments
+
+Software Engineer — Midwest Digital (2017–2019)
+- Full-stack features across web apps
+
+EDUCATION
+B.S. Software Engineering — University of Illinois

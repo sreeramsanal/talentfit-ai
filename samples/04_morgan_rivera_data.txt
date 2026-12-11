@@ -1,0 +1,21 @@
+Morgan Rivera
+Data Scientist
+morgan.rivera.demo@example.com | +1-555-0104 | Boston, MA
+
+SUMMARY
+Data scientist with hands-on ML prototyping and analytics pipelines in Python.
+
+SKILLS
+Python, pandas, scikit-learn, Machine Learning, SQL, Jupyter, Feature Engineering
+
+EXPERIENCE
+Data Scientist — Harbor Analytics (2020–Present)
+- Built classification models with scikit-learn
+- Analysis workflows in pandas and Jupyter
+- Partnered with product on experiment readouts
+
+Data Analyst — Beacon Insights (2018–2020)
+- SQL reporting and Python automation
+
+EDUCATION
+M.S. Data Science — Northeastern University

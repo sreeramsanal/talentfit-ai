@@ -1,6 +1,6 @@
-# ResumeMatch — resume screening POC
+# ResumeMatch — Resume Screening
 
-Internal / client POC: upload resume PDFs, extract structured profiles with Gemini, then **rank candidates** by required skills or a short job description.
+Upload resume PDFs, extract structured profiles with Gemini, then **rank candidates** by required skills or a short job description.
 
 ## Features
 
@@ -53,24 +53,9 @@ Use the fictional candidates in [`samples/`](samples/) (PDF preferred; TXT also 
 
 **Note:** MVP supports **text-based PDFs** (and `.txt`). Scanned image-only PDFs need OCR (out of scope).
 
-## Deploy — Streamlit Community Cloud
-
-This LMS item expects a **live URL**.
-
-1. Push this folder to a **GitHub** repository (this folder as repo root, or keep path `resume_screener_submission/`).
-2. Open https://share.streamlit.io → **New app**.
-3. Select the repo and branch.
-4. **Main file path:** `app.py` (or `resume_screener_submission/app.py` if the app is in a subfolder).
-5. Under **Advanced settings / Secrets**, add:
-
 ```toml
 GEMINI_API_KEY = "your-real-key"
 ```
-
-6. Deploy. Copy the `https://….streamlit.app` URL into the LMS submission.
-7. Graders: download sample PDFs from the repo `samples/` folder, then upload them in the live app (Cloud cannot see your laptop disk).
-
-Never commit `.env`. Cloud installs packages from `requirements.txt`.
 
 ## Files
 

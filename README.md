@@ -71,4 +71,4 @@ GEMINI_API_KEY = "your-real-key"
 
 ## Live demo
 
-_Add your Streamlit Cloud URL here after deploy._
+https://talentfit-ai-sree.streamlit.app
